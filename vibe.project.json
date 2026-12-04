@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "QA Credencial",
+    "slug": "qa-cred-01",
+    "area": "e2e-backend"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "qa-cred-01-dev",
+    "staging": "qa-cred-01-stg",
+    "prod": "qa-cred-01"
   },
   "style": {
     "theme": "databricks",
